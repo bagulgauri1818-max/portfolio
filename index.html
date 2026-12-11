@@ -3,77 +3,68 @@
 <head>
 <title>Gauri — Creator & Builder</title>
 <style>
-    * { box-sizing: border-box; }
-  body { margin:0; font-family: 'Segoe UI', Arial; background: #F3F4F8; color: #2E3440; }
-  .hero { background: #1A1E2E; color: white; padding: 50px 20px 40px; text-align: center; }
-  .hero img { width: 150px; height: 150px; border-radius: 50%; border: 4px solid #A5B4FC; object-fit: cover; }
-  .hero h1 { font-size: 38px; margin: 15px 0 5px; }
-  .hero h1 span { color: #A5B4FC; }
-  .hero p { color: #C7CBDD; max-width: 600px; margin: 10px auto; line-height: 1.6; }
-  .tag { display:inline-block; background: #2A2F45; border:1px solid #3D435F; padding: 7px 14px; border-radius: 20px; font-size: 13px; margin: 4px; }
-  .container { max-width: 800px; margin: -20px auto 30px; padding: 0 15px; }
-  .two { display: flex; gap: 15px; }
-  .box { flex:1; background: white; padding: 22px; border-radius: 18px; box-shadow: 0 5px 20px rgba(0,0,0,0.06); text-align: left; }
-  .box h2 { margin-top:0; font-size: 20px; }
-  .box p { color: #666; font-size: 14px; line-height: 1.6; }
-  .box ul { padding-left: 18px; color: #555; font-size: 14px; line-height: 1.8; }
-  .section { background: white; padding: 25px; border-radius: 18px; margin-top: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.06); text-align: left; }
-  .bar-bg { background: #EEF0FA; border-radius: 10px; height: 9px; margin: 6px 0 14px; overflow: hidden; }
-  .bar { height: 100%; background: #6366F1; border-radius: 10px; }
-  .project { border: 1px solid #E8EAF2; padding: 16px; border-radius: 14px; margin: 10px 0; display:flex; justify-content: space-between; align-items: center; }
-  .btn { display:inline-block; background: #6366F1; color: white; text-decoration: none; padding: 12px 28px; border-radius: 30px; font-weight: 600; margin-top: 10px; }
-  .btn-dark { background: #1A1E2E; }
-  @media (max-width:600px){ .two{flex-direction:column;} .hero h1{font-size:30px;} }
+    * { box-sizing: border-box; margin:0; padding:0; }
+  body { font-family: 'Segoe UI', Arial; background: #1A1E2E; color: white; height: 100vh; display:flex; align-items:center; justify-content:center; padding: 15px; }
+  .page { background: white; color: #2E3440; width: 100%; max-width: 900px; border-radius: 20px; overflow: hidden; display:flex; }
+  .left { background: #1A1E2E; color: white; width: 38%; padding: 28px 22px; text-align:center; display:flex; flex-direction:column; justify-content:center; }
+  .left img { width: 120px; height: 120px; border-radius: 50%; border: 3px solid #A5B4FC; object-fit:cover; margin: 0 auto 12px; }
+  .left h1 { font-size: 24px; line-height:1.2; }
+  .left h1 span { color: #A5B4FC; }
+  .left p { color: #C7CBDD; font-size: 13px; line-height:1.5; margin-top:10px; }
+  .tags { margin-top:12px; }
+  .tags span { display:inline-block; background:#2A2F45; border:1px solid #3D435F; padding:5px 10px; border-radius:20px; font-size:11px; margin:2px; }
+  .right { width: 62%; padding: 22px; }
+  .two { display:flex; gap: 12px; }
+  .box { flex:1; background: #F7F7FB; border:1px solid #E8EAF2; border-radius:14px; padding: 14px; text-align:center; }
+  .icon { font-size: 32px; }
+  .box h3 { font-size: 15px; margin: 6px 0; }
+  .box p { font-size: 12px; color:#666; line-height:1.5; }
+  .skills { margin-top:14px; }
+  .skills h3 { font-size:14px; margin-bottom:8px; }
+  .pill { display:inline-block; background:#EEF0FA; color:#4A4F7A; padding:6px 11px; border-radius:20px; font-size:12px; margin:2px; font-weight:600; }
+  .row { display:flex; gap:10px; margin-top:14px; }
+  .mini { flex:1; background:#FAFAFD; border:1px solid #E8EAF2; border-radius:12px; padding:10px; font-size:12px; text-align:left; }
+  .mini b { font-size:13px; }
+  .btn { display:block; background:#6366F1; color:white; text-align:center; text-decoration:none; padding:11px; border-radius:25px; font-weight:600; font-size:13px; margin-top:14px; }
+  @media (max-width:700px){ body{height:auto; display:block;} .page{flex-direction:column;} .left,.right{width:100%;} }
 </style>
 </head>
 <body>
-  <div class="hero">
-    <img src="https://github.com/bagulgauri1818-max.png">
-    <h1>Hi, I'm Gauri <span>— I Create. I Code.</span></h1>
-    <p>I don't like to stay in one box. I love to create — sometimes it's code, sometimes it's a game, sometimes it's something totally new. If it's interesting, I'll try to build it.</p>
-    <div><span class="tag">✨ Creative</span><span class="tag">💻 Technical</span><span class="tag">📍 Mumbai</span></div>
-  </div>
-
-  <div class="container">
-    <div class="two">
-      <div class="box">
-        <h2>🎨 Creative Me</h2>
-        <p>I think in ideas, stories and visuals. I love trying new things every time.</p>
-        <ul>
-          <li>New ideas & concepts</li>
-          <li>Games & interactive ideas</li>
-          <li>Designs & aesthetics</li>
-          <li>Always exploring something new</li>
-        </ul>
+  <div class="page">
+    <div class="left">
+      <img src="https://github.com/bagulgauri1818-max.png">
+      <h1>Hi, I'm Gauri<br><span>I Create. I Code.</span></h1>
+      <p>I don't like to stay in one box. I love to create — sometimes it's code, sometimes it's a game, sometimes it's something totally new.</p>
+      <div class="tags"><span>✨ Creative</span><span>💻 Technical</span><span>📍 Mumbai</span></div>
+    </div>
+    <div class="right">
+      <div class="two">
+        <div class="box">
+          <div class="icon">🎨</div>
+          <h3>Creative Me</h3>
+          <p>Ideas • Games<br>Designs • New Things<br>Always Exploring</p>
+        </div>
+        <div class="box">
+          <div class="icon">💻</div>
+          <h3>Technical Me</h3>
+          <p>Websites • Python<br>HTML • CSS • JS<br>Building Real Projects</p>
+        </div>
       </div>
-      <div class="box">
-        <h2>💻 Technical Me</h2>
-        <p>I love turning those ideas into real working projects with code.</p>
-        <ul>
-          <li>Building websites & web apps</li>
-          <li>Python mini-projects</li>
-          <li>Learning by building, not just watching</li>
-          <li>GitHub • Problem Solving</li>
-        </ul>
+      <div class="skills">
+        <h3>🛠️ My Skills</h3>
+        <span class="pill">🎨 Creativity 95%</span>
+        <span class="pill">🌐 HTML & CSS</span>
+        <span class="pill">🐍 Python</span>
+        <span class="pill">✨ JavaScript</span>
+        <span class="pill">💡 Ideas</span>
       </div>
+      <div class="row">
+        <div class="mini"><b>🌐 Portfolio</b><br>My first live website — designed by me</div>
+        <div class="mini"><b>🐍 Python Projects</b><br>Fun mini apps — learning by building</div>
+      </div>
+      <a class="btn" href="https://github.com/bagulgauri1818-max">Visit My GitHub →</a>
+      <p style="text-align:center; color:#999; font-size:11px; margin-top:8px;">Create. Explore. Repeat. • Made by Gauri</p>
     </div>
-
-    <div class="section">
-      <h2>🛠️ My Skills</h2>
-      <p style="font-size:14px; margin:0;">HTML & CSS</p><div class="bar-bg"><div class="bar" style="width:75%"></div></div>
-      <p style="font-size:14px; margin:0;">Python</p><div class="bar-bg"><div class="bar" style="width:60%"></div></div>
-      <p style="font-size:14px; margin:0;">JavaScript</p><div class="bar-bg"><div class="bar" style="width:45%"></div></div>
-      <p style="font-size:14px; margin:0;">Creativity & Ideas</p><div class="bar-bg"><div class="bar" style="width:95%"></div></div>
-    </div>
-
-    <div class="section">
-      <h2>🚀 What I'm Building</h2>
-      <div class="project"><div><b>My Portfolio Website</b><br><span style="color:#777; font-size:13px;">This site — my first live project, designed by me.</span></div><span>🌐</span></div>
-      <div class="project"><div><b>Python Mini Projects</b><br><span style="color:#777; font-size:13px;">Small fun apps — learning by building.</span></div><span>🐍</span></div>
-      <div class="project"><div><b>Next Idea — Coming Soon</b><br><span style="color:#777; font-size:13px;">Something new & different. Stay tuned!</span></div><span>💡</span></div>
-      <center><a class="btn" href="https://github.com/bagulgauri1818-max">Visit My GitHub</a> <a class="btn btn-dark" href="https://github.com/bagulgauri1818-max">See My Code</a></center>
-    </div>
-    <p style="text-align:center; color:#999; font-size:12px;">Made with curiosity by Gauri • Create. Explore. Repeat.</p>
   </div>
 </body>
 </html>
