@@ -1,40 +1,79 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Gauri - Creator</title>
+<title>Gauri — Creator & Builder</title>
 <style>
-  body { margin:0; font-family: 'Segoe UI', Arial; background: #F3F4F8; text-align:center; color: #2E3440; }
-  .card { background: white; width: 88%; max-width: 600px; margin: 30px auto; padding: 35px 25px; border-radius: 20px; box-shadow: 0 8px 25px rgba(0,0,0,0.07); }
-  img { width: 170px; height: 170px; border-radius: 50%; border: 3px solid #DDE1F0; object-fit: cover; }
-  h1 { color: #2E3440; font-size: 30px; margin: 15px 0 5px; }
-  .sub { color: #7A7F9A; font-size: 15px; margin-bottom: 15px; }
-  .vibe { background: #EEF0FA; display:inline-block; padding: 8px 18px; border-radius: 20px; font-weight: 600; color: #4A4F7A; font-size: 14px; }
-  .skills span { background: #F7F7FB; border: 1px solid #E3E6F0; padding: 7px 12px; border-radius: 20px; display: inline-block; margin: 4px; font-size: 13px; color: #555; }
-  .btn { display:inline-block; background: #2E3440; color: white; text-decoration: none; padding: 12px 28px; border-radius: 30px; margin-top: 18px; font-weight: 600; font-size: 14px; }
-  .projects { text-align:left; margin-top: 25px; }
-  .project { background: #FAFAFD; border: 1px solid #E8EAF2; padding: 15px; border-radius: 14px; margin: 10px 0; }
-  .project b { color: #2E3440; }
-  .project p { color: #777; font-size: 13px; margin: 5px 0 0; }
+    * { box-sizing: border-box; }
+  body { margin:0; font-family: 'Segoe UI', Arial; background: #F3F4F8; color: #2E3440; }
+  .hero { background: #1A1E2E; color: white; padding: 50px 20px 40px; text-align: center; }
+  .hero img { width: 150px; height: 150px; border-radius: 50%; border: 4px solid #A5B4FC; object-fit: cover; }
+  .hero h1 { font-size: 38px; margin: 15px 0 5px; }
+  .hero h1 span { color: #A5B4FC; }
+  .hero p { color: #C7CBDD; max-width: 600px; margin: 10px auto; line-height: 1.6; }
+  .tag { display:inline-block; background: #2A2F45; border:1px solid #3D435F; padding: 7px 14px; border-radius: 20px; font-size: 13px; margin: 4px; }
+  .container { max-width: 800px; margin: -20px auto 30px; padding: 0 15px; }
+  .two { display: flex; gap: 15px; }
+  .box { flex:1; background: white; padding: 22px; border-radius: 18px; box-shadow: 0 5px 20px rgba(0,0,0,0.06); text-align: left; }
+  .box h2 { margin-top:0; font-size: 20px; }
+  .box p { color: #666; font-size: 14px; line-height: 1.6; }
+  .box ul { padding-left: 18px; color: #555; font-size: 14px; line-height: 1.8; }
+  .section { background: white; padding: 25px; border-radius: 18px; margin-top: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.06); text-align: left; }
+  .bar-bg { background: #EEF0FA; border-radius: 10px; height: 9px; margin: 6px 0 14px; overflow: hidden; }
+  .bar { height: 100%; background: #6366F1; border-radius: 10px; }
+  .project { border: 1px solid #E8EAF2; padding: 16px; border-radius: 14px; margin: 10px 0; display:flex; justify-content: space-between; align-items: center; }
+  .btn { display:inline-block; background: #6366F1; color: white; text-decoration: none; padding: 12px 28px; border-radius: 30px; font-weight: 600; margin-top: 10px; }
+  .btn-dark { background: #1A1E2E; }
+  @media (max-width:600px){ .two{flex-direction:column;} .hero h1{font-size:30px;} }
 </style>
 </head>
 <body>
-  <div class="card">
+  <div class="hero">
     <img src="https://github.com/bagulgauri1818-max.png">
-    <h1>Hi, I'm Gauri 👋</h1>
-    <div class="sub">Creator • Explorer • Builder</div>
-    <p>I don't like to stay in one box.<br>I love to create — sometimes it's code, sometimes it's a game, sometimes it's something totally new.<br>If it's interesting, I'll try to build it.</p>
-    <div class="vibe">✨ Create. Explore. Repeat. ✨</div>
-    <div class="skills" style="margin-top:16px">
-      <span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Games</span><span>Ideas</span>
-    </div>
-    <div class="projects">
-      <h3 style="color:#2E3440; font-size:18px;">My Creations</h3>
-      <div class="project"><b>My Portfolio</b><p>This website — my first live project!</p></div>
-      <div class="project"><b>Python Projects</b><p>Fun mini apps I'm building & learning</p></div>
-      <div class="project"><b>New Idea Coming Soon</b><p>Something new & different — stay tuned!</p></div>
-    </div>
-    <a class="btn" href="https://github.com/bagulgauri1818-max">Visit My GitHub</a>
+    <h1>Hi, I'm Gauri <span>— I Create. I Code.</span></h1>
+    <p>I don't like to stay in one box. I love to create — sometimes it's code, sometimes it's a game, sometimes it's something totally new. If it's interesting, I'll try to build it.</p>
+    <div><span class="tag">✨ Creative</span><span class="tag">💻 Technical</span><span class="tag">📍 Mumbai</span></div>
   </div>
-  <p style="color:#999; font-size:12px;">Made by Gauri • Mumbai</p>
+
+  <div class="container">
+    <div class="two">
+      <div class="box">
+        <h2>🎨 Creative Me</h2>
+        <p>I think in ideas, stories and visuals. I love trying new things every time.</p>
+        <ul>
+          <li>New ideas & concepts</li>
+          <li>Games & interactive ideas</li>
+          <li>Designs & aesthetics</li>
+          <li>Always exploring something new</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h2>💻 Technical Me</h2>
+        <p>I love turning those ideas into real working projects with code.</p>
+        <ul>
+          <li>Building websites & web apps</li>
+          <li>Python mini-projects</li>
+          <li>Learning by building, not just watching</li>
+          <li>GitHub • Problem Solving</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>🛠️ My Skills</h2>
+      <p style="font-size:14px; margin:0;">HTML & CSS</p><div class="bar-bg"><div class="bar" style="width:75%"></div></div>
+      <p style="font-size:14px; margin:0;">Python</p><div class="bar-bg"><div class="bar" style="width:60%"></div></div>
+      <p style="font-size:14px; margin:0;">JavaScript</p><div class="bar-bg"><div class="bar" style="width:45%"></div></div>
+      <p style="font-size:14px; margin:0;">Creativity & Ideas</p><div class="bar-bg"><div class="bar" style="width:95%"></div></div>
+    </div>
+
+    <div class="section">
+      <h2>🚀 What I'm Building</h2>
+      <div class="project"><div><b>My Portfolio Website</b><br><span style="color:#777; font-size:13px;">This site — my first live project, designed by me.</span></div><span>🌐</span></div>
+      <div class="project"><div><b>Python Mini Projects</b><br><span style="color:#777; font-size:13px;">Small fun apps — learning by building.</span></div><span>🐍</span></div>
+      <div class="project"><div><b>Next Idea — Coming Soon</b><br><span style="color:#777; font-size:13px;">Something new & different. Stay tuned!</span></div><span>💡</span></div>
+      <center><a class="btn" href="https://github.com/bagulgauri1818-max">Visit My GitHub</a> <a class="btn btn-dark" href="https://github.com/bagulgauri1818-max">See My Code</a></center>
+    </div>
+    <p style="text-align:center; color:#999; font-size:12px;">Made with curiosity by Gauri • Create. Explore. Repeat.</p>
+  </div>
 </body>
 </html>
