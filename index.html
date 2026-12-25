@@ -1,61 +1,113 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Gauri — I Create. I Code.</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gauri — codewithgauri</title>
 <style>
-  *{margin:0; padding:0; box-sizing:border-box;}
-  body{font-family:'Segoe UI',Arial; background:#FFF3E8; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:22px;}
-  .wrap{background:#FFFBF5; max-width:920px; width:100%; border-radius:28px; overflow:hidden; display:flex; box-shadow:0 20px 60px rgba(180,120,60,0.25); border:1px solid #FFE8D0;}
-  .left{background:linear-gradient(180deg,#2B1A2E 0%, #4A2340 100%); color:white; padding:38px 28px; width:38%; text-align:center; display:flex; flex-direction:column; justify-content:center;}
-  .left img{width:135px; height:135px; object-fit:cover; border-radius:50%; border:4px solid #FFB88A; margin:0 auto 16px; box-shadow:0 0 0 4px rgba(255,184,138,0.25);}
-  .left h1{font-size:27px; line-height:1.2;} .left h1 span{color:#FFB88A;}
-  .left p{font-size:13.5px; line-height:1.7; color:#F5D6C5; margin:14px 0 18px;}
-  .tag{display:inline-block; background:#FFF3E8; color:#4A2340; padding:7px 13px; border-radius:20px; font-size:11px; font-weight:800; margin:3px;}
-  .right{padding:30px 28px; width:62%;}
-  .row{display:flex; gap:12px;}
-  .box{background:#FFF1E0; border:1px solid #FFE0C2; border-radius:18px; padding:16px; margin-bottom:14px; flex:1;}
-  .box h3{font-size:15px; margin-bottom:6px; color:#4A2340;} .box p{font-size:13px; color:#7A5A5A; line-height:1.6;}
-  .pill{display:inline-block; background:#FFEEDD; border:1px solid #FFD9B5; padding:7px 12px; border-radius:20px; font-size:12.5px; font-weight:600; margin:4px 4px 0 0; color:#5A3A3A;}
-  .project{background:white; border:1px solid #FFE0C2; border-radius:18px; padding:16px; margin-bottom:12px; display:flex; gap:12px; align-items:flex-start;}
-  .project .emoji{font-size:32px; background:#FFF1E0; width:52px; height:52px; border-radius:14px; display:flex; align-items:center; justify-content:center; flex-shrink:0;}
-  .project b{font-size:15px; color:#2B1A2E;} .project p{font-size:12.5px; color:#7A5A5A; margin:5px 0 8px; line-height:1.5;}
-  .project a{font-size:12.5px; color:#E86A4A; font-weight:800; text-decoration:none;}
-  .project a:hover{text-decoration:underline;}
-  .btn{display:block; background:#E86A4A; color:white; text-align:center; padding:15px; border-radius:16px; font-weight:800; text-decoration:none; margin-top:8px; box-shadow:0 8px 20px rgba(232,106,74,0.3);}
-  .btn:hover{background:#D95535;}
-  .foot{text-align:center; font-size:11.5px; color:#A98A8A; margin-top:12px;}
-  @media(max-width:700px){ .wrap{flex-direction:column;} .left,.right{width:100%;} .row{flex-direction:column;} }
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#fff8ef;color:#2b1a2e;line-height:1.65}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1080px;margin:auto;padding:28px 20px 60px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:8px 0 34px}
+.logo{font-family:Georgia,serif;font-size:22px}.logo span{color:#c95f3d}
+.navlinks{display:flex;gap:20px;font-size:14px;font-weight:700}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:34px;align-items:center;padding:26px 0 46px}
+.small{letter-spacing:3px;text-transform:uppercase;font-size:11px;color:#b05a35;font-weight:800;margin-bottom:14px}
+h1{font-family:Georgia,serif;font-size:56px;line-height:1.05;font-weight:400}
+h1 em{color:#c95f3d}
+.hero p{font-size:17px;color:#5f4a4a;margin:20px 0 26px;max-width:620px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{background:#2b1a2e;color:#fff;padding:14px 22px;border-radius:30px;font-weight:800;font-size:14px}
+.btn.light{background:#ffd98a;color:#2b1a2e}
+.card{background:#2b1a2e;color:#fff;border-radius:26px;padding:28px;box-shadow:0 24px 50px rgba(43,26,46,.25)}
+.card h3{font-family:Georgia,serif;font-size:28px;font-weight:400;line-height:1.25;margin-bottom:14px}
+.card p{color:#e8dccf;font-size:14.5px}
+.path{margin-top:20px;display:grid;gap:10px}
+.path div{background:rgba(255,255,255,.09);padding:11px 14px;border-radius:14px;font-size:14px}
+.path b{color:#ffd98a}
+section{padding:38px 0}
+h2{font-family:Georgia,serif;font-size:36px;font-weight:400;margin-bottom:8px}
+.sub{color:#7a5a5a;margin-bottom:24px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.project{background:#fff;border:1px solid #f0dfca;border-radius:22px;padding:24px;transition:.2s}
+.project:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(43,26,46,.13)}
+.icon{font-size:30px;margin-bottom:14px}
+.tag{display:inline-block;background:#fff1df;color:#b05a35;padding:5px 10px;border-radius:20px;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px}
+.project h3{font-family:Georgia,serif;font-size:23px;font-weight:400;margin-bottom:9px}
+.project p{color:#665252;font-size:14.5px;margin-bottom:18px}
+.open{font-weight:800;color:#c95f3d;font-size:14px}
+.learn{background:linear-gradient(135deg,#2b1a2e,#6b3428);color:#fff;border-radius:28px;padding:34px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+.learn h2{color:#fff}.learn p{color:#f3e4d3}
+.steps{display:grid;gap:10px}
+.steps div{background:rgba(255,255,255,.1);border-radius:15px;padding:13px 15px;font-size:14px}
+.steps b{color:#ffd98a}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skills span{background:#fff;border:1px solid #ecd9bd;padding:10px 15px;border-radius:24px;font-weight:700;font-size:14px}
+footer{text-align:center;padding:36px 0 0;color:#8a6f6f;font-size:14px}
+footer b{color:#2b1a2e}
+@media(max-width:820px){
+.hero,.learn{grid-template-columns:1fr}
+.grid{grid-template-columns:1fr}
+h1{font-size:42px}.navlinks{display:none}
+}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="left">
-    <img src="https://github.com/bagulgauri1818-max.png" alt="Gauri">
-    <h1>Hi, I'm Gauri<br><span>I Create. I Code.</span></h1>
-    <p>Hey, welcome to my little world 💛<br>I don't like to stay in one box.<br>Sometimes it's code, sometimes it's a game, sometimes it's something totally new.<br><br>I make things that people can <b style="color:white;">feel</b>, not just use.</p>
-    <div><span class="tag">✨ CREATIVE</span> <span class="tag">💻 TECHNICAL</span> <span class="tag">📍 MUMBAI</span></div>
-  </div>
-  <div class="right">
-    <div class="row">
-      <div class="box"><h3>🎨 Creative Me</h3><p>Ideas • Games<br>Designs • New Things<br>Always Exploring</p></div>
-      <div class="box"><h3>💻 Technical Me</h3><p>Websites • Python<br>HTML • CSS • JS<br>Building Real Projects</p></div>
-    </div>
-    <div class="box" style="flex:none;"><h3>🛠️ My Skills</h3><span class="pill">🎨 Creativity 95%</span><span class="pill">🌐 HTML & CSS</span><span class="pill">🐍 Python</span><span class="pill">✨ JavaScript</span><span class="pill">💡 Ideas</span></div>
 
-    <div style="font-size:12px; font-weight:800; letter-spacing:1px; color:#E86A4A; margin:4px 0 10px;">✨ MY WORK — TRY IT, DON'T JUST READ IT</div>
-
-    <div class="project">
-      <div class="emoji">✨</div>
-      <div><b>Find Your Symbol</b><p>Not a test. Answer how you really feel, and I'll tell you your symbol — with a small letter written for you.</p><a href="https://bagulgauri1818-max.github.io/find-your-symbol/" target="_blank">Find Your Symbol →</a></div>
-    </div>
-    <div class="project">
-      <div class="emoji">💰</div>
-      <div><b>Money Master</b><p>Learn money by playing. For people who can't understand finance — 4 simple rounds.</p><a href="https://bagulgauri1818-max.github.io/money-master/" target="_blank">Play Game →</a></div>
-    </div>
-
-    <a class="btn" href="https://github.com/bagulgauri1818-max" target="_blank">Visit My GitHub →</a>
-    <div class="foot">Create. Explore. Repeat. • Made with 💛 by Gauri</div>
-  </div>
+<nav>
+<div class="logo">code<span>with</span>gauri</div>
+<div class="navlinks">
+<a href="#projects">Projects</a>
+<a href="#learn">Learn With Me</a>
+<a href="https://github.com/bagulgauri1818-max" target="_blank">GitHub</a>
 </div>
-</body>
-</html>
+</nav>
+
+<div class="hero">
+<div>
+<div class="small">Creator • Beginner • Learning in public</div>
+<h1>Hi, I'm Gauri.<br>I don't like to stay<br>in <em>one box.</em></h1>
+<p>I love to create — sometimes it's code, sometimes it's a game, sometimes it's a 3D world, sometimes it's data. If it's interesting, I'll try to build it. And I'll write what I learned, so another beginner can start too.</p>
+<div class="btns">
+<a class="btn" href="https://github.com/bagulgauri1818-max/learn-with-gauri" target="_blank">Start Learning With Me →</a>
+<a class="btn light" href="#projects">See My Projects</a>
+</div>
+</div>
+
+<div class="card">
+<h3>My learning path</h3>
+<p>Not expert. Not finished. Just moving, one small project at a time.</p>
+<div class="path">
+<div><b>01</b> &nbsp;HTML & CSS — making pages</div>
+<div><b>02</b> &nbsp;JavaScript — making games</div>
+<div><b>03</b> &nbsp;3D Worlds — walking inside</div>
+<div><b>04</b> &nbsp;Data Analyst — understanding numbers</div>
+</div>
+</div>
+</div>
+
+<section id="learn">
+<div class="learn">
+<div>
+<div class="small" style="color:#ffd98a">For beginners</div>
+<h2>Learn With Gauri</h2>
+<p>New to coding or data? Visit my GitHub and follow my path from zero. Every lesson is simple: what I made, what I learned, and what was difficult.</p>
+<br>
+<a class="btn light" href="https://github.com/bagulgauri1818-max/learn-with-gauri" target="_blank">Open Learn With Gauri →</a>
+</div>
+<div class="steps">
+<div><b>Lesson path</b><br>HTML → JavaScript → Games → 3D</div>
+<div><b>Now learning</b><br>Data Analyst from zero</div>
+<div><b>Lesson 1 ready</b><br>What is data? With daily life example</div>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Selected projects</h2>
+<p class="sub">Not everything I made. Only projects that show a different side of me — feeling, exploring, and learning.</p>
+
+<div class="grid">
+<a class
