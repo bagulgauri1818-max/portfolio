@@ -1,66 +1,34 @@
-<div align="center">
-
 # Gauri — codewithgauri
 
-### I Create. I Code. I Learn in Public.
+Hi, I'm Gauri. I build what excites me.
 
-Hi, I'm Gauri. I don't like to stay in one box.
+Not stuck in one box. I create with code, games, ideas and data —
+and I am learning in public, from zero, so beginners can learn with me.
 
-Sometimes it's code, sometimes it's a game,
-sometimes it's a 3D world, sometimes it's data.
+## 📊 Start Here
 
-**If it's interesting, I'll try to build it.**
+**[Open My Data Analyst Folder](https://bagulgauri1818-max.github.io/learn-with-gauri/04-data-analyst-beginner/)**
 
-🌐 **Live Portfolio:** https://bagulgauri1818-max.github.io/portfolio/
+4 beginner lessons live. Excel, charts and Python —
+in simple English, with pages you can try yourself.
 
-</div>
+## 🌐 Live Portfolio
 
----
+**[bagulgauri1818-max.【entity-github¦canonical_name=GitHub】.io/portfolio](https://bagulgauri1818-max.github.io/portfolio/)**
 
-## 📊 Data Analyst — Learning in Public
+## 🎨 Creative
 
-I am starting **Data Analyst from zero.**
+Posters, stories, games and small worlds.
+I like making things people can feel and connect with, not just look at.
 
-Simple lessons for beginners:
-what is data, tables, charts, Excel, Python,
-and how to find insight from numbers.
+## 💻 Technical
 
-👉 **Open Data Analyst Folder:**
-https://github.com/bagulgauri1818-max/learn-with-gauri/tree/main/04-data-analyst-beginner
-
----
-
-## 🌱 Learn With Gauri
-
-New to coding or data? Follow my beginner path:
-
-**HTML → CSS → JavaScript → Games → 3D Worlds → Data Analyst**
-
-Every lesson has:
-- What I made
-- What I learned
-- What was difficult
-
-👉 **Start Here:**
-https://github.com/bagulgauri1818-max/learn-with-gauri
+Code, interactive pages and data.
+I am building my Data Analyst path step by step, in the open, for other beginners.
 
 ---
 
-## 🎨 Creative + 💻 Technical
+> If it's interesting, I'll try to build it.
 
-**Creative:** Ideas, design, writing, new things  
-**Technical:** HTML, CSS, JavaScript, Data, Charts
-
-**Learning now:** Data Analysis, Excel, Python
-
----
-
-<div align="center">
-
-*Create. Explore. Repeat.*
-
-**Beginner today. Better tomorrow.**
-
-Made with 💛 by Gauri
-
-</div>
+**Create. Explore. Repeat.**
+Beginner today, better tomorrow.
