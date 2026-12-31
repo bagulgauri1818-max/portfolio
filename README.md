@@ -1,34 +1,57 @@
-# Gauri — codewithgauri
+# Hi, I'm Gauri 👋
 
-Hi, I'm Gauri. I build what excites me.
+### Not stuck in one box. I build what excites me — code, games, ideas & more.
 
-Not stuck in one box. I create with code, games, ideas and data —
-and I am learning in public, from zero, so beginners can learn with me.
+**Create. Explore. Repeat.**
 
-## 📊 Start Here
+I am a beginner learning in public, from zero.
+If you are also starting, you can learn with me.
 
-**[Open My Data Analyst Folder](https://bagulgauri1818-max.github.io/learn-with-gauri/04-data-analyst-beginner/)**
+---
 
-4 beginner lessons live. Excel, charts and Python —
-in simple English, with pages you can try yourself.
+## 📊 Start Here — My Data Analyst Folder
 
-## 🌐 Live Portfolio
+**New visitor? Click this first.**
 
-**[bagulgauri1818-max.【entity-github¦canonical_name=GitHub】.io/portfolio](https://bagulgauri1818-max.github.io/portfolio/)**
+**▶ Open Data Analyst Beginner Series:** <a href="https://bagulgauri1818-max.github.io/learn-with-gauri/04-data-analyst-beginner/">Click Here</a>
 
-## 🎨 Creative
+7 lessons live, in simple English:
+- 01 — What Is Data?
+- 02 — Excel Basics, try live
+- 03 — Charts and Insights, try live
+- 04 — Python for Data, click Run and try live
+- 05 — First Mini Project: My Day in Data ⭐ try live
+- 06 — Cleaning Messy Data, try live
+- 07 — SQL Basics, click a question and try live
 
-Posters, stories, games and small worlds.
-I like making things people can feel and connect with, not just look at.
+---
 
-## 💻 Technical
+## 🌐 My Portfolio
 
-Code, interactive pages and data.
-I am building my Data Analyst path step by step, in the open, for other beginners.
+**Open My Portfolio:** <a href="https://bagulgauri1818-max.github.io/portfolio/">Click Here</a>
+
+---
+
+## 🎨 Creative + 💻 Technical
+
+**Creative:** Posters, stories, games and small worlds.
+Things people can feel and connect with.
+
+**Technical:** Code, interactive pages and data.
+Building my Data Analyst path step by step, in the open.
+
+---
+
+## 🌱 Learn With Gauri
+
+**Open Learn With Gauri Repo:** <a href="https://github.com/bagulgauri1818-max/learn-with-gauri">Click Here</a>
+
+Every folder has: what I made, what I learned, what was difficult.
+Read in order. Try it yourself. Change one thing.
 
 ---
 
 > If it's interesting, I'll try to build it.
 
-**Create. Explore. Repeat.**
-Beginner today, better tomorrow.
+*Beginner today, better tomorrow.*
+**codewithgauri**
