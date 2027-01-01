@@ -15,7 +15,7 @@ If you are also starting, you can learn with me.
 
 **▶ Open Data Analyst Beginner Series:** <a href="https://bagulgauri1818-max.github.io/learn-with-gauri/04-data-analyst-beginner/">Click Here</a>
 
-7 lessons live, in simple English:
+8 lessons live, in simple English:
 - 01 — What Is Data?
 - 02 — Excel Basics, try live
 - 03 — Charts and Insights, try live
@@ -23,6 +23,7 @@ If you are also starting, you can learn with me.
 - 05 — First Mini Project: My Day in Data ⭐ try live
 - 06 — Cleaning Messy Data, try live
 - 07 — SQL Basics, click a question and try live
+- 08 — SQL Part 2: GROUP BY, make groups and try live
 
 ---
 
